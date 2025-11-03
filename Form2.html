@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Event Registration Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f0f2f8;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .form-container {
+      background-color: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      max-width: 480px;
+      width: 90%;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 5px;
+    }
+
+    p {
+      text-align: center;
+      color: #555;
+      font-size: 14px;
+      margin-bottom: 25px;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+    }
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 15px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    .row {
+      display: flex;
+      gap: 15px;
+    }
+
+    .col {
+      flex: 1;
+    }
+
+    .checkbox-group {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px 15px;
+      margin-bottom: 15px;
+    }
+
+    .checkbox-group label {
+      font-weight: normal;
+    }
+
+    .section-title {
+      font-weight: bold;
+      margin: 20px 0 10px;
+    }
+
+    .terms {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 15px;
+      font-size: 14px;
+    }
+
+    button {
+      width: 100%;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    @media (max-width: 600px) {
+      .row {
+        flex-direction: column;
+      }
+    }
+    </style>
+  </head>
+<body>
+
+  <div class="form-container">
+    <h2>Event Registration Form</h2>
+    <p>Please fill out the form below to register for the event.</p>
+
+    <form>
+      <div class="row">
+        <div class="col">
+          <label for="fname">First Name</label>
+          <input type="text" id="fname" placeholder="John">
+        </div>
+        <div class="col">
+          <label for="lname">Last Name</label>
+          <input type="text" id="lname" placeholder="Doe">
+        </div>
+      </div>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" placeholder="john.doe@example.com">
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" placeholder="+1 (555) 123-4567">
+
+      <div class="row">
+        <div class="col">
+          <label for="country">Country</label>
+          <select id="country">
+            <option>Select Country</option>
+            <option>Indonesia</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Japan</option>
+          </select>
+        </div>
+        <div class="col">
+          <label for="dob">Date of Birth</label>
+          <input type="date" id="dob">
+        </div>
+      </div>
+
+      <label>T-Shirt Size</label>
+      <div class="checkbox-group">
+        <label><input type="checkbox"> Small</label>
+        <label><input type="checkbox"> Medium</label>
+        <label><input type="checkbox"> Large</label>
+        <label><input type="checkbox"> Extra Large</label>
+      </div>
+
+      <div class="section-title">Emergency Contact Information</div>
+
+      <label for="emergencyName">Emergency Contact Name</label>
+      <input type="text" id="emergencyName" placeholder="Jane Smith">
+
+      <label for="emergencyPhone">Emergency Contact Phone Number</label>
+      <input type="tel" id="emergencyPhone" placeholder="+1 (555) 123-4567">
+
+      <div class="terms">
+        <input type="checkbox" id="agree">
+        <label for="agree">I agree to the terms and conditions of this event.</label>
+      </div>
+
+      <button type="submit">Register Now</button>
+    </form>
+  </div>
+
+</body>
+</html>
